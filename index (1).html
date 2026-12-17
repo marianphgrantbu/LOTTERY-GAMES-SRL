@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOTTERY GAMES SRL | Certified Draw Visualization & Interactive B2B Systems</title>
+    <meta name="description" content="LOTTERY GAMES SRL (lotterygames.click) is a Rome-based B2B interactive draw visualization, cryptographic RNG audit software, and native iOS/iPadOS engineering studio.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        lotto: {
+                            bg: '#040814',
+                            card: '#0b1224',
+                            surface: '#121d38',
+                            border: '#1e293b',
+                            accent: '#f59e0b', /* Precision Gold Amber */
+                            accent2: '#38bdf8', /* Cryptographic Sky Cyan */
+                            textMuted: '#94a3b8',
+                            textWhite: '#f8fafc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #040814;
+            color: #f8fafc;
+        }
+        .bg-studio-grid {
+            background-image: 
+                linear-gradient(rgba(245, 158, 11, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+            background-size: 44px 44px;
+            background-attachment: fixed;
+        }
+        .spa-view {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.25s ease-in-out;
+        }
+        .spa-view.active {
+            display: block;
+            opacity: 1;
+        }
+        .form-input {
+            width: 100%;
+            padding: 0.875rem 1.15rem;
+            border-radius: 0.625rem;
+            border: 1px solid #1e293b;
+            background-color: #040814;
+            color: #f8fafc;
+            transition: all 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #f59e0b;
+            box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #fbbf24 0%, #38bdf8 55%, #34d399 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .filter-btn.active {
+            background-color: #f59e0b;
+            color: #040814;
+            border-color: #f59e0b;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col bg-studio-grid relative">
+
+    <!-- Top Corporate Verification Bar -->
+    <div class="bg-lotto-card/95 border-b border-lotto-border/80 text-xs text-lotto-textMuted py-2 px-6 relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-3">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"></span>
+                <span class="font-medium text-lotto-textWhite">LOTTERY GAMES SRL</span>
+                <span class="hidden md:inline text-lotto-border">|</span>
+                <span class="hidden md:inline font-mono">D-U-N-S®: 433532105</span>
+                <span class="hidden lg:inline text-lotto-border">|</span>
+                <span class="hidden lg:inline">Roma, Italy</span>
+            </div>
+            <div class="flex items-center space-x-4 font-mono">
+                <span>lotterygames.click</span>
+                <span class="text-lotto-border">•</span>
+                <a href="mailto:admin@lotterygames.click" class="text-lotto-accent hover:underline">admin@lotterygames.click</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="sticky top-0 w-full z-40 bg-lotto-bg/90 backdrop-blur-xl border-b border-lotto-border transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#home" class="flex items-center group relative z-10">
+                    <div class="w-10 h-10 border border-lotto-accent/40 bg-gradient-to-br from-lotto-accent/20 to-lotto-accent2/20 rounded-lg flex items-center justify-center mr-3 group-hover:scale-105 transition-transform shadow-[0_0_15px_rgba(245,158,11,0.18)]">
+                        <svg class="w-6 h-6 text-lotto-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg sm:text-xl tracking-widest text-lotto-textWhite uppercase block leading-none">Lottery Games</span>
+                        <span class="text-[10px] font-mono tracking-widest text-lotto-textMuted uppercase">Draw Systems & Metal Simulation</span>
+                    </div>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-7 relative z-10">
+                    <a href="#about" class="nav-scroll-link text-xs font-semibold text-lotto-textMuted hover:text-lotto-textWhite uppercase tracking-widest transition-colors">Studio</a>
+                    <a href="#services" class="nav-scroll-link text-xs font-semibold text-lotto-textMuted hover:text-lotto-textWhite uppercase tracking-widest transition-colors">Capabilities</a>
+                    <a href="#projects" class="nav-scroll-link text-xs font-semibold text-lotto-textMuted hover:text-lotto-textWhite uppercase tracking-widest transition-colors">Software</a>
+                    <a href="#registry" class="nav-scroll-link text-xs font-semibold text-lotto-textMuted hover:text-lotto-textWhite uppercase tracking-widest transition-colors">Registry</a>
+                    <a href="#support" class="text-xs font-semibold text-lotto-textMuted hover:text-lotto-textWhite uppercase tracking-widest transition-colors">Support</a>
+                    <a href="#support" class="px-5 py-2.5 rounded-lg bg-lotto-textWhite text-lotto-bg text-xs font-bold uppercase tracking-widest hover:bg-lotto-accent hover:text-lotto-bg transition-colors">
+                        Partner Portal
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center relative z-10">
+                    <button id="mobileMenuBtn" class="text-lotto-textMuted hover:text-white transition-colors p-2" aria-label="Toggle Menu">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h16M4 17h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-lotto-card border-b border-lotto-border relative z-10 shadow-2xl">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="#about" class="nav-scroll-link block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Studio Overview</a>
+                <a href="#services" class="nav-scroll-link block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Capabilities</a>
+                <a href="#projects" class="nav-scroll-link block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Software Suite</a>
+                <a href="#registry" class="nav-scroll-link block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Corporate Registry</a>
+                <a href="#support" class="block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Enterprise Support</a>
+                <a href="#privacy" class="block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest border-b border-lotto-border/50">Privacy Policy</a>
+                <a href="#terms" class="block px-4 py-3 text-xs font-semibold text-lotto-textMuted hover:text-white uppercase tracking-widest">Terms of Service</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow relative z-10">
+        
+        <!-- ==================== HOME VIEW ==================== -->
+        <div id="view-home" class="spa-view active">
+            
+            <!-- Hero Section -->
+            <section class="py-20 lg:py-28 px-6">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center max-w-4xl mx-auto">
+                        <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-lotto-accent/40 bg-lotto-accent/10 text-lotto-accent text-xs font-bold tracking-widest uppercase mb-8 shadow-[0_0_15px_rgba(245,158,11,0.12)]">
+                            Roma, Italy • B2B Draw Visualization & Cryptographic Simulation Systems
+                        </div>
+                        <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white leading-tight mb-8">
+                            Deterministic Draw & <br/>
+                            <span class="text-gradient">Interactive 3D Systems.</span>
+                        </h1>
+                        <p class="text-lg md:text-xl text-lotto-textMuted max-w-3xl mx-auto font-light leading-relaxed mb-10">
+                            <strong>LOTTERY GAMES SRL</strong> (<span class="text-lotto-textWhite font-mono text-base">lotterygames.click</span>) is an Italian B2B software engineering studio headquartered in Rome. We architect Metal-accelerated 3D draw visualization engines, cryptographic RNG audit SDKs, and native retail companion utilities for iOS and iPadOS.
+                        </p>
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                            <a href="#projects" class="nav-scroll-link w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-lotto-accent to-amber-500 text-lotto-bg font-bold text-xs uppercase tracking-widest hover:opacity-95 transition-all shadow-lg">
+                                Explore Software Suite
+                            </a>
+                            <a href="#registry" class="nav-scroll-link w-full sm:w-auto px-8 py-4 rounded-xl bg-lotto-card border border-lotto-border text-white font-bold text-xs uppercase tracking-widest hover:border-lotto-accent/60 transition-all">
+                                Verify Corporate Registry
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Key Studio Metrics -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-20">
+                        <div class="bg-lotto-card/90 border border-lotto-border p-6 rounded-2xl text-center">
+                            <p class="text-xs font-bold text-lotto-accent uppercase tracking-widest mb-2">Headquarters</p>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">Roma, 00147</p>
+                            <p class="text-xs text-lotto-textMuted mt-1">Italian Republic</p>
+                        </div>
+                        <div class="bg-lotto-card/90 border border-lotto-border p-6 rounded-2xl text-center">
+                            <p class="text-xs font-bold text-lotto-accent2 uppercase tracking-widest mb-2">Core Stack</p>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">Metal 3 & Swift 6</p>
+                            <p class="text-xs text-lotto-textMuted mt-1">iOS / iPadOS Native</p>
+                        </div>
+                        <div class="bg-lotto-card/90 border border-lotto-border p-6 rounded-2xl text-center">
+                            <p class="text-xs font-bold text-emerald-400 uppercase tracking-widest mb-2">D-U-N-S® Verified</p>
+                            <p class="font-mono text-xl sm:text-2xl font-bold text-white">433532105</p>
+                            <p class="text-xs text-lotto-textMuted mt-1">Registered Italian SRL</p>
+                        </div>
+                        <div class="bg-lotto-card/90 border border-lotto-border p-6 rounded-2xl text-center">
+                            <p class="text-xs font-bold text-lotto-accent2 uppercase tracking-widest mb-2">Data Governance</p>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">EU GDPR</p>
+                            <p class="text-xs text-lotto-textMuted mt-1">Cryptographic Audit</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Studio Overview & Practice (#about) -->
+            <section id="about" class="py-24 px-6 border-t border-lotto-border bg-lotto-bg/85 backdrop-blur-sm">
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                        <div class="lg:col-span-6">
+                            <p class="text-xs font-bold text-lotto-accent uppercase tracking-widest mb-3">About the Studio</p>
+                            <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-6 leading-tight">
+                                Statistical Integrity Meets Real-Time 3D Graphics.
+                            </h2>
+                            <div class="space-y-5 text-lotto-textMuted text-base leading-relaxed">
+                                <p>
+                                    Headquartered at Via Mario Musco 73 in Rome, <strong>LOTTERY GAMES SRL</strong> is a specialized B2B software engineering firm focused on deterministic draw visualization, statistical simulation tooling, and point-of-sale display companions for regulated European entertainment networks.
+                                </p>
+                                <p>
+                                    Legacy draw presentation terminals and browser-based number displays often suffer from frame drops, unverified client-side state, and high hardware maintenance overhead. Our engineering team develops native Swift and Metal 3 applications tailored for Apple Silicon iPadOS kiosks and iOS field terminals—delivering 120Hz physically-simulated draw graphics paired with verifiable SHA-3 seed attestation.
+                                </p>
+                                <p>
+                                    LOTTERY GAMES SRL operates strictly as a B2B technology and software provider; we do not process consumer wagers on our web infrastructure, focusing exclusively on licensing certified visualization runtimes, statistical profilers, and enterprise mobile utilities to authorized partners.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-6 space-y-6">
+                            <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl">
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 rounded-lg bg-lotto-accent/10 border border-lotto-accent/30 flex items-center justify-center text-lotto-accent font-display font-bold mr-4 flex-shrink-0">01</div>
+                                    <div>
+                                        <h3 class="font-display text-xl font-bold text-white mb-2">Metal 3 Rigid-Body Draw Visualization</h3>
+                                        <p class="text-lotto-textMuted text-sm leading-relaxed">
+                                            High-precision 3D chamber physics, refractive glass shaders, and 120fps ProMotion rendering engineered natively for iPad Pro retail displays and broadcast preview monitors.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl">
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 rounded-lg bg-lotto-accent2/10 border border-lotto-accent2/30 flex items-center justify-center text-lotto-accent2 font-display font-bold mr-4 flex-shrink-0">02</div>
+                                    <div>
+                                        <h3 class="font-display text-xl font-bold text-white mb-2">Cryptographic Seed & Entropy Auditing</h3>
+                                        <p class="text-lotto-textMuted text-sm leading-relaxed">
+                                            Verifiable hash-chain logging, chi-square uniformity testing, and CryptoKit signature validation ensuring transparent draw auditability across distributed endpoints.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl">
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-display font-bold mr-4 flex-shrink-0">03</div>
+                                    <div>
+                                        <h3 class="font-display text-xl font-bold text-white mb-2">MDM Fleet & Kiosk Synchronization</h3>
+                                        <p class="text-lotto-textMuted text-sm leading-relaxed">
+                                            Resilient offline caching, low-latency schedule feeds, and Apple Business Manager deployment support for multi-location retail tablet fleets across Italy and the EU.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Core Capabilities & Services (#services) -->
+            <section id="services" class="py-24 px-6 border-t border-lotto-border">
+                <div class="max-w-7xl mx-auto">
+                    <div class="mb-16 max-w-3xl">
+                        <p class="text-xs font-bold text-lotto-accent2 uppercase tracking-widest mb-3">Core Competencies</p>
+                        <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-4">B2B Engineering Capabilities</h2>
+                        <p class="text-lotto-textMuted text-lg">Full-cycle interactive visualization development, statistical modeling, and secure iOS/iPadOS enterprise deployment.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl flex flex-col justify-between hover:border-lotto-accent/40 transition-colors">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-lotto-bg border border-lotto-border flex items-center justify-center text-lotto-accent mb-6">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path></svg>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-white mb-3">3D Draw & Physics Runtimes</h3>
+                                <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                    Deterministic 3D ball-draw and wheel visualization engines built on Metal 3 and RealityKit for crisp 4K external display output from iPadOS.
+                                </p>
+                            </div>
+                            <div class="pt-4 border-t border-lotto-border/60 text-xs font-mono text-lotto-accent">
+                                Metal 3 • RealityKit • 120Hz
+                            </div>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl flex flex-col justify-between hover:border-lotto-accent/40 transition-colors">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-lotto-bg border border-lotto-border flex items-center justify-center text-lotto-accent2 mb-6">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-white mb-3">RNG Audit & Verification</h3>
+                                <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                    Statistical entropy validation suites, NIST SP 800-22 test harnesses, and Apple CryptoKit attestation modules for compliance teams.
+                                </p>
+                            </div>
+                            <div class="pt-4 border-t border-lotto-border/60 text-xs font-mono text-lotto-accent2">
+                                CryptoKit • SHA-3 • C++20
+                            </div>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl flex flex-col justify-between hover:border-lotto-accent/40 transition-colors">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-lotto-bg border border-lotto-border flex items-center justify-center text-emerald-400 mb-6">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-white mb-3">Retail Companion Apps</h3>
+                                <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                    Native SwiftUI utilities for venue operators featuring VisionKit QR/barcode receipt verification, draw countdowns, and localized signage control.
+                                </p>
+                            </div>
+                            <div class="pt-4 border-t border-lotto-border/60 text-xs font-mono text-emerald-400">
+                                SwiftUI • VisionKit • AirPlay
+                            </div>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-7 rounded-2xl flex flex-col justify-between hover:border-lotto-accent/40 transition-colors">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-lotto-bg border border-lotto-border flex items-center justify-center text-purple-400 mb-6">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-white mb-3">Monte Carlo Math Modeling</h3>
+                                <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                    GPU-accelerated combinatorial simulation engines that verify prize-tier distribution tables across hundreds of millions of synthetic iterations.
+                                </p>
+                            </div>
+                            <div class="pt-4 border-t border-lotto-border/60 text-xs font-mono text-purple-400">
+                                Metal Compute •EU GDPR
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Software & Engineering Suite (#projects) -->
+            <section id="projects" class="py-24 px-6 border-t border-lotto-border bg-lotto-bg/85 backdrop-blur-sm">
+                <div class="max-w-7xl mx-auto">
+                    <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+                        <div>
+                            <p class="text-xs font-bold text-lotto-accent uppercase tracking-widest mb-3">Proprietary Technology</p>
+                            <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-3">Enterprise Software Suite</h2>
+                            <p class="text-lotto-textMuted text-lg max-w-2xl">Visualization runtimes, cryptographic verification SDKs, and retail mobile companions engineered by LOTTERY GAMES SRL.</p>
+                        </div>
+
+                        <!-- Interactive Filter Controls -->
+                        <div class="flex flex-wrap gap-2" id="projectFilters">
+                            <button data-filter="all" class="filter-btn active px-4 py-2 rounded-lg border border-lotto-border text-xs font-bold uppercase tracking-wider transition-colors">All Systems (4)</button>
+                            <button data-filter="visualization" class="filter-btn px-4 py-2 rounded-lg border border-lotto-border text-lotto-textMuted hover:text-white text-xs font-bold uppercase tracking-wider transition-colors">3D & Retail</button>
+                            <button data-filter="audit" class="filter-btn px-4 py-2 rounded-lg border border-lotto-border text-lotto-textMuted hover:text-white text-xs font-bold uppercase tracking-wider transition-colors">Audit & Math</button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="projectGrid">
+                        <!-- App 1 -->
+                        <div data-category="visualization" class="project-card bg-lotto-card border border-lotto-border p-8 rounded-2xl hover:border-lotto-accent/50 transition-all duration-300 shadow-lg flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start mb-6">
+                                    <div class="w-14 h-14 bg-lotto-bg border border-lotto-border rounded-xl flex items-center justify-center text-lotto-accent">
+                                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path></svg>
+                                    </div>
+                                    <span class="inline-flex items-center px-3.5 py-1.5 bg-emerald-950/50 text-emerald-400 border border-emerald-500/30 text-xs font-bold uppercase tracking-wider rounded-full">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2"></span> B2B Production
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-3xl font-bold text-white mb-3">LottoDraw Metal 3D</h3>
+                                <p class="text-lotto-textMuted text-base leading-relaxed mb-6">
+                                    A real-time 3D pneumatic chamber and mechanical draw visualization runtime built on Apple Metal 3. Renders physically-based lighting, sub-millisecond collision dynamics, and multi-screen Stage Manager feeds natively on iPad Pro.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-lotto-border/70 flex flex-wrap justify-between items-center gap-2 text-xs text-lotto-textMuted font-mono">
+                                <span>Platform: iPadOS 17.0+ (M-Series)</span>
+                                <span class="text-lotto-accent">v2.5 Enterprise</span>
+                            </div>
+                        </div>
+
+                        <!-- App 2 -->
+                        <div data-category="audit" class="project-card bg-lotto-card border border-lotto-border p-8 rounded-2xl hover:border-lotto-accent2/50 transition-all duration-300 shadow-lg flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start mb-6">
+                                    <div class="w-14 h-14 bg-lotto-bg border border-lotto-border rounded-xl flex items-center justify-center text-lotto-accent2">
+                                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                                    </div>
+                                    <span class="inline-flex items-center px-3.5 py-1.5 bg-sky-950/50 text-sky-400 border border-sky-500/30 text-xs font-bold uppercase tracking-wider rounded-full">
+                                        <span class="w-2 h-2 rounded-full bg-sky-400 mr-2"></span> Core Infrastructure
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-3xl font-bold text-white mb-3">MuscoRNG Audit SDK</h3>
+                                <p class="text-lotto-textMuted text-base leading-relaxed mb-6">
+                                    Our cryptographic draw-attestation and statistical telemetry middleware. Generates tamper-evident SHA-3 Merkle logs, Secure Enclave device signatures, and real-time distribution diagnostics for licensed B2B operators.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-lotto-border/70 flex flex-wrap justify-between items-center gap-2 text-xs text-lotto-textMuted font-mono">
+                                <span>Architecture: Swift 6 / CryptoKit</span>
+                                <span class="text-lotto-accent2">SDK v3.4</span>
+                            </div>
+                        </div>
+
+                        <!-- App 3 -->
+                        <div data-category="visualization" class="project-card bg-lotto-card border border-lotto-border p-8 rounded-2xl hover:border-lotto-accent/50 transition-all duration-300 shadow-lg flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start mb-6">
+                                    <div class="w-14 h-14 bg-lotto-bg border border-lotto-border rounded-xl flex items-center justify-center text-emerald-400">
+                                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"></path></svg>
+                                    </div>
+                                    <span class="inline-flex items-center px-3.5 py-1.5 bg-amber-950/50 text-amber-400 border border-amber-500/30 text-xs font-bold uppercase tracking-wider rounded-full">
+                                        <span class="w-2 h-2 rounded-full bg-amber-400 mr-2"></span> Partner TestFlight
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-3xl font-bold text-white mb-3">RomaRetail Companion</h3>
+                                <p class="text-lotto-textMuted text-base leading-relaxed mb-6">
+                                    A point-of-sale operational companion for authorized retail venues on iOS and iPadOS. Combines VisionKit optical QR/barcode serial verification, historical draw archives, and automated kiosk display scheduling.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-lotto-border/70 flex flex-wrap justify-between items-center gap-2 text-xs text-lotto-textMuted font-mono">
+                                <span>Platform: iOS / iPadOS 17.0+</span>
+                                <span class="text-emerald-400">v1.9 Partner Build</span>
+                            </div>
+                        </div>
+
+                        <!-- App 4 -->
+                        <div data-category="audit" class="project-card bg-lotto-card border border-lotto-border p-8 rounded-2xl hover:border-lotto-accent2/50 transition-all duration-300 shadow-lg flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start mb-6">
+                                    <div class="w-14 h-14 bg-lotto-bg border border-lotto-border rounded-xl flex items-center justify-center text-purple-400">
+                                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                                    </div>
+                                    <span class="inline-flex items-center px-3.5 py-1.5 bg-purple-950/50 text-purple-300 border border-purple-500/30 text-xs font-bold uppercase tracking-wider rounded-full">
+                                        <span class="w-2 h-2 rounded-full bg-purple-400 mr-2"></span> Active R&D
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-3xl font-bold text-white mb-3">Probabilita Bench</h3>
+                                <p class="text-lotto-textMuted text-base leading-relaxed mb-6">
+                                    An internal Metal Compute combinatorial profiler for iPadOS and macOS workstations. Executes multi-billion-iteration Monte Carlo simulations to audit mathematical variance and prize-matrix stability prior to certification.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-lotto-border/70 flex flex-wrap justify-between items-center gap-2 text-xs text-lotto-textMuted font-mono">
+                                <span>Engine: Metal Compute Shaders</span>
+                                <span class="text-purple-400">Internal Studio Tool</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Selected Studio Engagements / Case Studies -->
+            <section class="py-24 px-6 border-t border-lotto-border">
+                <div class="max-w-7xl mx-auto">
+                    <div class="mb-14">
+                        <p class="text-xs font-bold text-lotto-accent2 uppercase tracking-widest mb-3">Applied Engineering</p>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-3">Selected Studio Projects & Deployments</h2>
+                        <p class="text-lotto-textMuted text-base max-w-2xl">Representative B2B visualization and cryptographic audit deployments engineered from our Rome headquarters.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div class="bg-lotto-card border border-lotto-border p-8 rounded-2xl">
+                            <span class="text-xs font-mono text-lotto-accent uppercase tracking-widest">Case 01 • Retail Signage Fleet</span>
+                            <h3 class="font-display text-2xl font-bold text-white mt-2 mb-4">Lazio Retail Kiosk Modernization</h3>
+                            <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                Replaced legacy x86 display boxes across partner venues in Lazio with MDM-managed iPadOS controllers driving 60/120Hz HDMI draw-schedule boards and offline-resilient feed caching.
+                            </p>
+                            <div class="text-xs font-mono text-lotto-textWhite bg-lotto-bg px-3 py-2 rounded border border-lotto-border">
+                                Stack: RomaRetail Companion + ABM
+                            </div>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-8 rounded-2xl">
+                            <span class="text-xs font-mono text-lotto-accent2 uppercase tracking-widest">Case 02 • Real-Time 3D Graphics</span>
+                            <h3 class="font-display text-2xl font-bold text-white mt-2 mb-4">120Hz Broadcast Draw Core</h3>
+                            <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                Engineered a deterministic Metal 3 rigid-body sphere simulation engine capable of locked 120fps studio output with real-time cryptographic seed overlays for live audit verification.
+                            </p>
+                            <div class="text-xs font-mono text-lotto-textWhite bg-lotto-bg px-3 py-2 rounded border border-lotto-border">
+                                Stack: LottoDraw Metal 3D + Swift 6
+                            </div>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-8 rounded-2xl">
+                            <span class="text-xs font-mono text-emerald-400 uppercase tracking-widest">Case 03 • Compliance Middleware</span>
+                            <h3 class="font-display text-2xl font-bold text-white mt-2 mb-4">Zero-PII Audit Log Architecture</h3>
+                            <p class="text-lotto-textMuted text-sm leading-relaxed mb-6">
+                                Delivered an EU-hosted SHA-3 draw attestation pipeline that records immutable statistical telemetry without capturing end-consumer personal identifiers, simplifying GDPR compliance audits.
+                            </p>
+                            <div class="text-xs font-mono text-lotto-textWhite bg-lotto-bg px-3 py-2 rounded border border-lotto-border">
+                                Stack: MuscoRNG Audit SDK + TLS 1.3
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Corporate Registry & Domain Verification (#registry) -->
+            <section id="registry" class="py-24 px-6 border-t border-lotto-border bg-lotto-bg/90">
+                <div class="max-w-5xl mx-auto">
+                    <div class="mb-10 text-center md:text-left">
+                        <p class="text-xs font-bold text-lotto-accent uppercase tracking-widest mb-2">Official Corporate Identification</p>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-2">Corporate Registry & Domain Association</h2>
+                        <p class="text-lotto-textMuted text-base">Verified Italian corporate registration (Società a Responsabilità Limitata) and official web domain ownership details.</p>
+                    </div>
+
+                    <div class="bg-lotto-card border border-lotto-border p-8 md:p-12 rounded-[2rem] relative overflow-hidden shadow-2xl">
+                        <div class="absolute top-0 right-0 w-24 h-24 border-t border-r border-lotto-accent/20 pointer-events-none"></div>
+                        <div class="absolute bottom-0 left-0 w-24 h-24 border-b border-l border-lotto-accent/20 pointer-events-none"></div>
+
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-10 pb-8 border-b border-lotto-border relative z-10">
+                            <div>
+                                <p class="text-xs font-bold text-lotto-accent uppercase tracking-widest mb-2">Legal Entity Name</p>
+                                <h3 class="text-2xl md:text-3xl font-display font-bold text-white uppercase tracking-wider leading-snug">LOTTERY GAMES SRL</h3>
+                            </div>
+                            <div class="mt-4 md:mt-0 flex-shrink-0 md:ml-4">
+                                <div class="px-5 py-2.5 bg-emerald-950/50 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-widest rounded-md flex items-center">
+                                    <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2 shadow-[0_0_8px_rgba(74,222,128,0.8)]"></span> Active Italian Entity
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 relative z-10">
+                            <div class="space-y-6">
+                                <div>
+                                    <p class="text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">D-U-N-S® Number</p>
+                                    <p class="text-xl font-mono text-white font-medium bg-lotto-bg inline-block px-5 py-2.5 border border-lotto-border rounded-md">433532105</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">Official Domain & Communications</p>
+                                    <div class="bg-lotto-bg border border-lotto-border rounded-lg p-4 space-y-2 font-mono text-sm">
+                                        <p class="text-lotto-textWhite"><span class="text-lotto-textMuted">Website:</span> https://lotterygames.click</p>
+                                        <p class="text-lotto-accent"><span class="text-lotto-textMuted">Email:</span> <a href="mailto:admin@lotterygames.click" class="hover:underline">admin@lotterygames.click</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <p class="text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-3">Registered Office Address (Sede Legale)</p>
+                                <div class="flex items-start bg-lotto-bg border border-lotto-border rounded-xl p-5">
+                                    <svg class="w-6 h-6 text-lotto-accent mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    <div>
+                                        <p class="text-lg text-white leading-relaxed font-medium">
+                                            VIA MARIO MUSCO 73<br>
+                                            ROMA, 00147<br>
+                                            Italy
+                                        </p>
+                                        <p class="text-xs text-lotto-textMuted mt-3">
+                                            Jurisdiction: Italian Republic • Registro delle Imprese di Roma
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== SUPPORT VIEW ==================== -->
+        <div id="view-support" class="spa-view pt-12 pb-32 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-8">
+                    <a href="#home" class="inline-flex items-center text-xs font-bold text-lotto-accent uppercase tracking-widest hover:text-white transition-colors">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        Return to Studio Overview
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Contact Form Side -->
+                    <div>
+                        <div class="mb-10">
+                            <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mb-4">Enterprise Support & Partner Portal</h1>
+                            <p class="text-lotto-textMuted text-lg">Contact the LOTTERY GAMES SRL engineering desk in Rome for B2B runtime licensing, TestFlight provisioning, cryptographic SDK documentation, or technical support.</p>
+                        </div>
+
+                        <div class="bg-lotto-card border border-lotto-border p-8 md:p-10 rounded-[2rem] shadow-2xl relative">
+                            <!-- Success Message Overlay -->
+                            <div id="formSuccess" class="hidden absolute inset-0 bg-lotto-card/95 backdrop-blur-sm rounded-[2rem] flex flex-col items-center justify-center text-center p-8 z-20">
+                                <div class="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mb-6">
+                                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                </div>
+                                <h3 class="font-display text-2xl font-bold text-white mb-2">Ticket Registered</h3>
+                                <p class="text-xs font-mono text-lotto-accent mb-4" id="ticketRef">REF: LGSR-2026-8841</p>
+                                <p class="text-lotto-textMuted text-sm max-w-md">Our Rome engineering desk has logged your request and typically responds within one business day (CET/CEST).</p>
+                                <button onclick="resetForm()" class="mt-6 px-6 py-2.5 border border-lotto-border text-lotto-textMuted hover:text-white rounded-full text-xs font-bold uppercase tracking-widest transition-colors">Submit Another Request</button>
+                            </div>
+
+                            <form id="supportForm" class="space-y-6">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">Representative Name</label>
+                                        <input type="text" name="name" required class="form-input" placeholder="Full Name">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">Corporate Email</label>
+                                        <input type="email" name="email" required class="form-input" placeholder="name@operator.eu">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">Inquiry Category</label>
+                                    <select name="subject" class="form-input appearance-none">
+                                        <option>LottoDraw Metal 3D Enterprise Licensing</option>
+                                        <option>MuscoRNG Audit SDK Documentation</option>
+                                        <option>RomaRetail Companion TestFlight / ABM</option>
+                                        <option>Technical Support & Diagnostics</option>
+                                        <option>Data Protection / EU GDPR Request</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-2">Technical Context</label>
+                                    <textarea name="message" rows="4" required class="form-input resize-none" placeholder="Describe your target iOS/iPadOS fleet, MDM setup, or integration inquiry..."></textarea>
+                                </div>
+                                <button type="submit" id="formSubmitBtn" class="w-full py-4 bg-gradient-to-r from-lotto-accent to-amber-500 text-lotto-bg font-bold tracking-widest uppercase text-xs rounded-xl hover:opacity-95 transition-all shadow-lg flex justify-center items-center">
+                                    Transmit Support Ticket
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="mt-8 p-6 bg-lotto-card border border-lotto-border rounded-2xl grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <p class="text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-1">Direct Engineering Desk</p>
+                                <a href="mailto:admin@lotterygames.click" class="text-lotto-accent hover:text-white transition-colors text-sm font-mono font-bold break-all">admin@lotterygames.click</a>
+                                <p class="text-xs text-lotto-textMuted mt-1">Mon–Fri, 09:30–18:30 CET/CEST</p>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-lotto-textMuted uppercase tracking-widest mb-1">Registered Office</p>
+                                <p class="text-sm text-white font-medium">VIA MARIO MUSCO 73</p>
+                                <p class="text-xs text-lotto-textMuted mt-1">00147 Roma, Italy</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Side -->
+                    <div class="pt-2 lg:pt-10">
+                        <h3 class="font-display text-2xl font-bold text-white mb-6">Technical & Licensing FAQ</h3>
+                        <div class="space-y-4">
+                            <!-- FAQ 1 -->
+                            <div class="border border-lotto-border rounded-xl bg-lotto-card overflow-hidden">
+                                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                                    <span class="font-semibold text-white">Does LOTTERY GAMES SRL operate consumer wagering on this website?</span>
+                                    <svg class="w-5 h-5 text-lotto-accent transition-transform duration-300 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="faq-content bg-lotto-bg px-6">
+                                    <p class="text-lotto-textMuted py-4 border-t border-lotto-border text-sm leading-relaxed">
+                                        No. LOTTERY GAMES SRL is strictly a B2B software engineering studio based in Rome (D-U-N-S® 433532105). We develop and license 3D draw visualization runtimes, statistical simulation tools, and retail display companion apps to authorized commercial operators.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 2 -->
+                            <div class="border border-lotto-border rounded-xl bg-lotto-card overflow-hidden">
+                                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                                    <span class="font-semibold text-white">How are your iOS and iPadOS enterprise applications distributed?</span>
+                                    <svg class="w-5 h-5 text-lotto-accent transition-transform duration-300 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="faq-content bg-lotto-bg px-6">
+                                    <p class="text-lotto-textMuted py-4 border-t border-lotto-border text-sm leading-relaxed">
+                                        Our B2B utilities and kiosk display runtimes are provisioned through Apple Business Manager (Custom Apps), MDM fleet deployment, TestFlight partner channels, and standard App Store utility distribution where applicable.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 3 -->
+                            <div class="border border-lotto-border rounded-xl bg-lotto-card overflow-hidden">
+                                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                                    <span class="font-semibold text-white">How does MuscoRNG Audit SDK comply with EU GDPR?</span>
+                                    <svg class="w-5 h-5 text-lotto-accent transition-transform duration-300 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="faq-content bg-lotto-bg px-6">
+                                    <p class="text-lotto-textMuted py-4 border-t border-lotto-border text-sm leading-relaxed">
+                                        All telemetry modules adhere to Regulation (EU) 2016/679 (GDPR) and Italian Legislative Decree 196/2003. Cryptographic draw logs record only mathematical seed hashes, timestamps, and hardware attestation tokens without personal consumer identifiers.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 4 -->
+                            <div class="border border-lotto-border rounded-xl bg-lotto-card overflow-hidden">
+                                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                                    <span class="font-semibold text-white">What are the Apple hardware requirements for LottoDraw Metal 3D?</span>
+                                    <svg class="w-5 h-5 text-lotto-accent transition-transform duration-300 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </button>
+                                <div class="faq-content bg-lotto-bg px-6">
+                                    <p class="text-lotto-textMuted py-4 border-t border-lotto-border text-sm leading-relaxed">
+                                        LottoDraw Metal 3D requires iPadOS 17.0 or later on Apple Silicon iPad Air or iPad Pro models for external 4K HDMI/USB-C display output, while RomaRetail Companion runs on iOS 17.0+ across iPhone 12 and newer devices.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PRIVACY VIEW ==================== -->
+        <div id="view-privacy" class="spa-view pt-12 pb-32 px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-6">
+                    <a href="#home" class="inline-flex items-center text-xs font-bold text-lotto-accent uppercase tracking-widest hover:text-white transition-colors">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        Return to Studio Overview
+                    </a>
+                </div>
+                <div class="bg-lotto-card border border-lotto-border p-10 md:p-16 rounded-[2rem] shadow-2xl">
+                    <h1 class="font-display text-3xl sm:text-4xl font-bold text-white mb-2">Privacy Policy</h1>
+                    <p class="text-lotto-accent text-xs font-bold tracking-widest uppercase mb-10 pb-8 border-b border-lotto-border">
+                        Effective Date: November 18, 2024 • LOTTERY GAMES SRL (lotterygames.click)
+                    </p>
+                    
+                    <div class="space-y-8 text-lotto-textMuted text-base leading-relaxed">
+                        <p><strong>LOTTERY GAMES SRL</strong> (D-U-N-S® Number: 433532105), with registered office at VIA MARIO MUSCO 73 ROMA, 00147 Italy, acts as the Data Controller (Titolare del Trattamento) for personal data processed through <span class="text-white font-mono text-sm">lotterygames.click</span> and our native iOS and iPadOS B2B software applications.</p>
+                        
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">1. Application Telemetry & Optical Scanner Data</h3>
+                            <p>We enforce strict data minimization across our software suite. Optical QR and barcode scans executed within RomaRetail Companion are decoded locally in volatile device memory via Apple VisionKit solely to validate serial formatting and draw schedules. Diagnostic logs contain only anonymized hardware identifiers, OS build versions, and Metal frame-pacing metrics.</p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">2. B2B Support & Partner Communications</h3>
+                            <p>Contact records voluntarily submitted through our Enterprise Support portal or emailed directly to <a href="mailto:admin@lotterygames.click" class="text-lotto-accent hover:underline">admin@lotterygames.click</a> (representative name, corporate email address, and technical context) are processed under Article 6(1)(b) and Article 6(1)(f) of Regulation (EU) 2016/679 (GDPR) strictly to provision software access and respond to support tickets.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">3. European Data Sovereignty & Statutory Rights</h3>
+                            <p>All data governance procedures comply with the EU General Data Protection Regulation (GDPR) and Italian Legislative Decree 196/2003 (as amended by D.Lgs. 101/2018). Data subjects may exercise their rights of access, rectification, erasure, restriction, or portability under Articles 15–22 GDPR by writing to <a href="mailto:admin@lotterygames.click" class="text-lotto-accent hover:underline">admin@lotterygames.click</a>, or lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== TERMS VIEW ==================== -->
+        <div id="view-terms" class="spa-view pt-12 pb-32 px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-6">
+                    <a href="#home" class="inline-flex items-center text-xs font-bold text-lotto-accent uppercase tracking-widest hover:text-white transition-colors">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        Return to Studio Overview
+                    </a>
+                </div>
+                <div class="bg-lotto-card border border-lotto-border p-10 md:p-16 rounded-[2rem] shadow-2xl">
+                    <h1 class="font-display text-3xl sm:text-4xl font-bold text-white mb-2">Terms of Service</h1>
+                    <p class="text-lotto-accent text-xs font-bold tracking-widest uppercase mb-10 pb-8 border-b border-lotto-border">
+                        Last Updated: November 18, 2024 • LOTTERY GAMES SRL (lotterygames.click)
+                    </p>
+                    
+                    <div class="space-y-8 text-lotto-textMuted text-base leading-relaxed">
+                        <p>Accessing <span class="text-white font-mono text-sm">lotterygames.click</span> or deploying visualization runtimes, cryptographic verification SDKs, and mobile utilities published by <strong>LOTTERY GAMES SRL</strong> constitutes acceptance of these Terms of Service.</p>
+                        
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">1. B2B Software Scope & Intellectual Property</h3>
+                            <p>LOTTERY GAMES SRL provides software engineering, 3D visualization engines, and statistical audit utilities; this website does not offer real-money wagering or consumer lottery ticket sales. All source code, Metal shaders, cryptographic schemas, and runtime binaries remain the exclusive property of LOTTERY GAMES SRL. Licensed partners receive a non-exclusive, non-transferable right to operate the software within their authorized device fleet.</p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">2. Regulatory Compliance & Certification Responsibility</h3>
+                            <p>Partner operators deploying our visualization or RNG audit modules within regulated jurisdictions remain responsible for maintaining their applicable local operating concessions and final laboratory certifications for their complete hardware-software stack.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-display font-bold text-white mb-3">3. Governing Law & Exclusive Jurisdiction</h3>
+                            <p>These Terms of Service are governed by and construed in accordance with the laws of the Italian Republic. Any dispute arising in connection with commercial licensing or corporate services provided by LOTTERY GAMES SRL shall be subject to the exclusive jurisdiction of the Courts of Rome (Foro di Roma), Italy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Comprehensive Corporate Footer -->
+    <footer class="border-t border-lotto-border bg-lotto-bg px-6 py-16 mt-auto relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-lotto-border">
+                <div class="lg:col-span-2">
+                    <span class="font-display font-bold text-white uppercase tracking-widest block mb-3 text-xl">LOTTERY GAMES SRL</span>
+                    <p class="text-lotto-textMuted text-sm leading-relaxed max-w-md mb-4">
+                        Rome-based B2B 3D draw visualization, cryptographic RNG audit software, and native Apple Silicon engineering studio.
+                    </p>
+                    <p class="text-xs font-mono text-lotto-textMuted">
+                        D-U-N-S® Number: <span class="text-white">433532105</span> • Domain: <span class="text-lotto-accent">lotterygames.click</span>
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold text-white uppercase tracking-widest mb-4">Registered Office</h4>
+                    <p class="text-sm text-lotto-textMuted leading-relaxed">
+                        VIA MARIO MUSCO 73<br>
+                        ROMA, 00147<br>
+                        Italy
+                    </p>
+                    <a href="mailto:admin@lotterygames.click" class="inline-block mt-3 text-xs font-mono text-lotto-accent hover:underline">admin@lotterygames.click</a>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold text-white uppercase tracking-widest mb-4">Navigation & Legal</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#about" class="nav-scroll-link text-lotto-textMuted hover:text-white transition-colors">Studio Practice</a></li>
+                        <li><a href="#projects" class="nav-scroll-link text-lotto-textMuted hover:text-white transition-colors">Software Suite</a></li>
+                        <li><a href="#support" class="text-lotto-textMuted hover:text-white transition-colors">Enterprise Support</a></li>
+                        <li><a href="#privacy" class="text-lotto-textMuted hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#terms" class="text-lotto-textMuted hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-lotto-textMuted font-mono gap-4">
+                <span>&copy; <span id="currentYear">2026</span> LOTTERY GAMES SRL. All rights reserved.</span>
+                <span>Registered in Italy • Via Mario Musco 73, 00147 Roma</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts (Routing, Section Scroll, Portfolio Filter, FAQ, Form Sim, Year) -->
+    <script>
+        // 1. Dynamic Year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // 2. Hybrid SPA View Routing & In-Page Section Scrolling
+        const pageViews = ['home', 'support', 'privacy', 'terms'];
+        const homeSections = ['about', 'services', 'projects', 'registry'];
+
+        function route() {
+            let hash = (window.location.hash || '#home').substring(1);
+            if (!hash) hash = 'home';
+
+            if (pageViews.includes(hash)) {
+                document.querySelectorAll('.spa-view').forEach(view => view.classList.remove('active'));
+                const targetView = document.getElementById('view-' + hash);
+                if (targetView) {
+                    targetView.classList.add('active');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            } else if (homeSections.includes(hash)) {
+                document.querySelectorAll('.spa-view').forEach(view => view.classList.remove('active'));
+                document.getElementById('view-home').classList.add('active');
+                const section = document.getElementById(hash);
+                if (section) {
+                    setTimeout(() => {
+                        section.scrollIntoView({ behavior: 'smooth' });
+                    }, 50);
+                }
+            } else {
+                document.querySelectorAll('.spa-view').forEach(view => view.classList.remove('active'));
+                document.getElementById('view-home').classList.add('active');
+            }
+        }
+        window.addEventListener('hashchange', route);
+        window.addEventListener('DOMContentLoaded', route);
+
+        // 3. Mobile Menu Toggle
+        const btn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileMenu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+
+        // 4. Portfolio Category Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(button => {
+            button.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active');
+                    b.classList.add('text-lotto-textMuted');
+                });
+                button.classList.add('active');
+                button.classList.remove('text-lotto-textMuted');
+
+                const filter = button.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // 5. FAQ Accordion Logic
+        document.querySelectorAll('.faq-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('svg');
+                
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // 6. Form Simulation Logic
+        const contactForm = document.getElementById('supportForm');
+        const formSubmitBtn = document.getElementById('formSubmitBtn');
+        const formSuccess = document.getElementById('formSuccess');
+        const ticketRef = document.getElementById('ticketRef');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const originalText = formSubmitBtn.innerHTML;
+                
+                formSubmitBtn.innerHTML = '<svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-lotto-bg inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Processing...';
+                
+                setTimeout(() => {
+                    const randCode = Math.floor(1000 + Math.random() * 9000);
+                    if (ticketRef) {
+                        ticketRef.textContent = 'REF: LGSR-' + new Date().getFullYear() + '-' + randCode;
+                    }
+                    contactForm.reset();
+                    formSubmitBtn.innerHTML = originalText;
+                    contactForm.style.opacity = '0';
+                    setTimeout(() => {
+                        contactForm.classList.add('hidden');
+                        contactForm.style.opacity = '1';
+                        formSuccess.classList.remove('hidden');
+                    }, 300);
+                }, 1200);
+            });
+        }
+
+        window.resetForm = function() {
+            formSuccess.classList.add('hidden');
+            contactForm.classList.remove('hidden');
+        };
+    </script>
+</body>
+</html>
